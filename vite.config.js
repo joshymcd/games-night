@@ -1,12 +1,12 @@
 import { defineConfig } from 'vite'
 import { devtools } from '@tanstack/devtools-vite'
 import viteReact from '@vitejs/plugin-react'
-import { TanStackRouterVite } from '@tanstack/router-plugin/vite'
+import { tanstackRouter } from '@tanstack/router-plugin/vite'
 import { fileURLToPath, URL } from 'node:url'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [TanStackRouterVite(), devtools(), viteReact()],
+  plugins: [tanstackRouter(), devtools(), viteReact()],
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
