@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-base text-text;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+      "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+      monospace;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-mauve text-base font-medium rounded-lg
+           hover:bg-lavender transition-colors
+           focus:outline-none focus:ring-2 focus:ring-mauve focus:ring-offset-2
+           focus:ring-offset-base;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-surface0 text-text font-medium rounded-lg
+           hover:bg-surface1 transition-colors
+           focus:outline-none focus:ring-2 focus:ring-surface2 focus:ring-offset-2
+           focus:ring-offset-base;
+  }
+
+  .btn-ghost {
+    @apply px-4 py-2 text-subtext1 font-medium rounded-lg
+           hover:bg-surface0 hover:text-text transition-colors
+           focus:outline-none focus:ring-2 focus:ring-surface1 focus:ring-offset-2
+           focus:ring-offset-base;
+  }
+
+  .btn-danger {
+    @apply px-4 py-2 bg-red text-base font-medium rounded-lg
+           hover:bg-maroon transition-colors
+           focus:outline-none focus:ring-2 focus:ring-red focus:ring-offset-2
+           focus:ring-offset-base;
+  }
+
+  .input {
+    @apply w-full px-3 py-2 bg-mantle border border-surface1 rounded-lg
+           text-text placeholder:text-overlay0
+           focus:outline-none focus:ring-2 focus:ring-mauve focus:border-transparent
+           transition-colors;
+  }
+
+  .card {
+    @apply bg-mantle border border-surface0 rounded-xl p-4 shadow-sm;
+  }
+}
